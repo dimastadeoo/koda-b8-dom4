@@ -20,7 +20,7 @@ while (x < 9){
         }else{
             const span = document.createElement('span')
             span.classList.add('black')
-            div.appendChild(span)
+            div.append(span)
         }
         
         y++
